@@ -2964,7 +2964,7 @@
     "pr_id": 71,
     "title": "Add non-linear (AWAV-GRA) spectral dispersion datasets",
     "created": "2026-11-16",
-    "state": "OPEN",
+    "state": "MERGED",
     "total_comments": 23,
     "reviewer_comments": 12,
     "churn_count": 4,
@@ -2973,6 +2973,38 @@
     "lines_changed": 339,
     "comments_per_100_loc": 3.54,
     "url": "https://bitbucket.org/dkistdc/dkist-data-simulator/pull-requests/71",
+    "_cache_version": 4
+  },
+  {
+    "repo": "dkist-data-simulator",
+    "pr_id": 72,
+    "title": "Write DL-NIRSP DNAXIS1\u20133 in FITS order so they match NAXIS1\u20133",
+    "created": "2026-12-08",
+    "state": "OPEN",
+    "total_comments": 4,
+    "reviewer_comments": 2,
+    "churn_count": 1,
+    "correctness_comments": 0,
+    "stylistic_comments": 0,
+    "lines_changed": 72,
+    "comments_per_100_loc": 2.78,
+    "url": "https://bitbucket.org/dkistdc/dkist-data-simulator/pull-requests/72",
+    "_cache_version": 4
+  },
+  {
+    "repo": "dkist-fits-specifications",
+    "pr_id": 102,
+    "title": "Make EXTNAME required in the trend schema",
+    "created": "2026-12-09",
+    "state": "OPEN",
+    "total_comments": 3,
+    "reviewer_comments": 3,
+    "churn_count": 1,
+    "correctness_comments": 0,
+    "stylistic_comments": 0,
+    "lines_changed": 35,
+    "comments_per_100_loc": 8.57,
+    "url": "https://bitbucket.org/dkistdc/dkist-fits-specifications/pull-requests/102",
     "_cache_version": 4
   }
 ]
